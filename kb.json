@@ -1,0 +1,69 @@
+{
+  "coins": [
+    {
+      "coin": "Bitcoin",
+      "symbol": "BTC",
+      "launch_year": 2009,
+      "consensus": "Proof of Work",
+      "chain_type": "Bitcoin",
+      "creator": "Satoshi Nakamoto",
+      "max_supply": 21000000,
+      "current_supply": 19234500,
+      "last_price": null,
+      "market_cap": null,
+      "price_timestamp": null
+    },
+    {
+      "coin": "Ethereum",
+      "symbol": "ETH",
+      "Ethereum": 2015,
+      "consensus": "Proof of Stake",
+      "chain_type": "Ethereum",
+      "creator": "Vitalik Buterin",
+      "max_supply": null,
+      "current_supply": 120000000,
+      "last_price": null,
+      "market_cap": null,
+      "price_timestamp": null
+    },
+    {
+      "coin": "Cardano",
+      "symbol": "ADA",
+      "launch_year": 2017,
+      "consensus": "Proof of Stake",
+      "chain_type": "Cardano",
+      "creator": "Charles Hoskinson",
+      "max_supply": 45000000000,
+      "current_supply": 34500000000,
+      "last_price": null,
+      "market_cap": null,
+      "price_timestamp": null
+    },
+    {
+      "coin": "Solana",
+      "symbol": "SOL",
+      "launch_year": 2020,
+      "consensus": "Proof of History + PoS",
+      "chain_type": "Solana",
+      "creator": "Anatoly Yakovenko",
+      "max_supply": 488630611,
+      "current_supply": 370000000,
+      "last_price": null,
+      "market_cap": null,
+      "price_timestamp": null
+    },
+    {
+      "coin": "Ripple",
+      "symbol": "XRP",
+      "launch_year": 2012,
+      "consensus": "Federated Consensus",
+      "chain_type": "RippleNet",
+      "creator": "Chris Larsen & Jed McCaleb",
+      "max_supply": 100000000000,
+      "current_supply": 52000000000,
+      "last_price": null,
+      "market_cap": null,
+      "price_timestamp": null
+    }
+  ]
+}
